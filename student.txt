@@ -1,5 +1,2 @@
-<<<<<<< HEAD
-student name:pooja
-=======
-student name:priya
->>>>>>> marks-feature
+student name : Preethi
+student marks: 95 
