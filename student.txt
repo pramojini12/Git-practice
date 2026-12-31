@@ -1,2 +1,3 @@
 student name : Preethi
 student marks: 95 
+student course : Java
